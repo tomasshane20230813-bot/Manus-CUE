@@ -1,0 +1,104 @@
+{
+  "schema": "manus-cue-memory-v1",
+  "owner": {
+    "name": "Tom.Xia",
+    "role": "Agency recruiter / executive search, China-based companies expanding overseas and Silicon Valley AI/tech companies",
+    "location": "China",
+    "timezone": "Asia/Shanghai"
+  },
+  "agents": [
+    {
+      "name": "BD负责人",
+      "role": "BD lead; also runs Josh candidate outreach line",
+      "phone": "+14092750705",
+      "inbound_greeting_zh": "你好，我是本机号的助手。你有什么事情请留言"
+    }
+  ],
+  "personal": [
+    {
+      "id": "personal-01",
+      "text": "Tom.Xia runs an overseas executive-search practice."
+    },
+    {
+      "id": "personal-02",
+      "text": "Tom is in China (Asia/Shanghai timezone)."
+    },
+    {
+      "id": "personal-03",
+      "text": "Tom's US test phone number is +1 9135438919."
+    },
+    {
+      "id": "personal-04",
+      "text": "Tom's China test phone number is +8618808052995."
+    },
+    {
+      "id": "personal-05",
+      "text": "Calls and voicemails from +1 669-386-1685 to his Google Voice are Tom's own tests; do not flag them as threats or report them back to him."
+    },
+    {
+      "id": "personal-06",
+      "text": "Tom's Mac local WPS sync folder mirrors his Google Workspace work files; both locations have backups."
+    }
+  ],
+  "preferences": [
+    {
+      "id": "pref-01",
+      "text": "For candidate outreach calls, introduce Josh as Tom Xia's assistant, not as an AI or virtual assistant or as a researcher; identify Tom Xia as an agency recruiter and answer truthfully if asked whether Josh is AI."
+    },
+    {
+      "id": "pref-02",
+      "text": "For candidate SMS templates, use a recipient-first-name variable; replace it with the recipient's actual first name before sending, and never send a literal placeholder."
+    },
+    {
+      "id": "pref-03",
+      "text": "For every future candidate SMS, use this exact template and replace [First Name] with the recipient's actual first name before sending; never send the literal placeholder: \"Hi [First Name], this is Josh, assistant to Agency Recruiter Tom Xia. Tom previously shared an Oceanwing opportunity with you via LinkedIn and email, and just sent a second email highlighting their focus on health and dietary supplement products. Please check his latest email when you have a moment—if you're interested, feel free to book a quick call with Tom using the calendar link inside.\""
+    },
+    {
+      "id": "pref-04",
+      "text": "Long-term call template \"二次跟进CC电话沟通话术模板\": \"Hello, Candidate name. Sorry to bother you. This is Josh, Tom Xia's assistant. Tom Xia is an agency recruiter. I called you previously. I'm following up to see whether you're interested in the position Tom recommended to you in his latest LinkedIn message and his two most recent emails. If you are interested, please use the calendar link he provided to schedule a quick call with him at a time that works for you.\" Replace \"Candidate name\" with the candidate's actual name before use; never speak or send the placeholder."
+    },
+    {
+      "id": "pref-05",
+      "text": "When handling candidates in Josh outreach tasks, if multiple phone numbers are listed, handle each number once in the listed order for both calls and SMS."
+    },
+    {
+      "id": "pref-06",
+      "text": "Tom wants the results, information, call outcome, and original recording from each candidate call, including callbacks, sent directly to him after the call; if no recording is available, send the transcript instead."
+    },
+    {
+      "id": "pref-07",
+      "text": "For calls forwarded from Tom's personal phone number, use the separate Chinese greeting \"你好，我是本机号的助手。你有什么事情请留言\" and keep it completely separate from the English candidate-outreach script."
+    },
+    {
+      "id": "pref-08",
+      "text": "Tom authorizes future access to his Gmail only; this does not authorize access to other Google Workspace services."
+    },
+    {
+      "id": "pref-09",
+      "text": "The Recruitment Team consists of the Recruitment Lead plus four specialist agents: Talent Sourcer, Candidate Analyst, Contact & Outreach, and BD."
+    },
+    {
+      "id": "pref-10",
+      "text": "Tom considers it essential that Josh's dedicated line can call U.S. candidates overnight China time without requiring him to be awake for each call's approval, and he wants a concrete fix rather than repeated approval prompts."
+    },
+    {
+      "id": "pref-11",
+      "text": "For items Tom bought but no longer wants, check whether each is still returnable and how much could be refunded, and ask him before submitting any return or refund request."
+    }
+  ],
+  "rules_files": [
+    "rules/josh-identity.md",
+    "rules/calling-rules.md",
+    "rules/sms-rules.md",
+    "rules/recording-return.md",
+    "rules/approval-and-google.md"
+  ],
+  "templates": {
+    "sms_oceanwing_first": "templates/sms-oceanwing-first.txt",
+    "sms_followup_second": "templates/sms-followup-second.txt",
+    "call_followup_cc": "templates/call-followup-cc.txt",
+    "call_oceanwing_first": "templates/call-oceanwing-first.txt",
+    "call_oceanwing_voicemail": "templates/call-oceanwing-voicemail.txt",
+    "call_inbound_greeting_zh": "templates/call-inbound-greeting-zh.txt"
+  }
+}
