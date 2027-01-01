@@ -20,6 +20,7 @@
   - `approval-and-google.md` — 授权审批与 Google 服务规则
 - `rules/gemini-model-priority.md` — Gemini 调用顺序与限定（Helium → 4 Hydrogen → Cue 自身模型；其他 Gemini 模型一律不用）
 - `skills/gemini-model-priority/SKILL.md` — 同上规则的 Cue Skill 版本，可直接添加为技能
+- `skills/josh-role-faq/SKILL.md` — Josh 候选人电话答疑工作流（企业背景与产品吸引点、职位职责要求与吸引点、薪资口径、英文短答、兜底与回传）
 - `import/新开Cue一键导入.md` — 新开 Cue 账户的导入步骤
 - `import/agent-instruction.txt` — 可整段粘贴到 Agent Instructions 的文本
 
@@ -38,4 +39,5 @@
 ## 更新记录
 
 - 2026-12-30：创建仓库，写入 Josh 全部话术模板、身份、规则与 Memory。
+- 2027-01-01：新增 Gemini 模型调用顺序规则；新增 Josh 候选人电话答疑工作流 `skills/josh-role-faq/SKILL.md`。
 - 2027-01-01：新增 Gemini 模型调用顺序规则（gemini-helium → gemini-4-hydrogen → Cue 自身模型，禁止其他 Gemini 模型），写入 rules/、skills/ 与 memory JSON。
