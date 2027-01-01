@@ -96,7 +96,8 @@
     "rules/calling-rules.md",
     "rules/sms-rules.md",
     "rules/recording-return.md",
-    "rules/approval-and-google.md"
+    "rules/approval-and-google.md",
+    "rules/gemini-model-priority.md"
   ],
   "templates": {
     "sms_oceanwing_first": "templates/sms-oceanwing-first.txt",
