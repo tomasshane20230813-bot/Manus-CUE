@@ -4,7 +4,7 @@
 
 ## 目录
 
-- `memory/manus-cue-memory.json` — 结构化个人事实与偏好（6 条 personal、11 条 preference），字段 `text` 可直接逐条写入 Cue Memory。
+- `memory/manus-cue-memory.json` — 结构化个人事实与偏好（6 条 personal、12 条 preference），字段 `text` 可直接逐条写入 Cue Memory。
 - `templates/` — 全部话术模板原文：
   - `sms-oceanwing-first.txt` — Oceanwing 第一封跟进短信模板（占位符 `[First Name]`）
   - `sms-followup-second.txt` — 二次跟进短信模板（占位符 `[First Name]`）
@@ -18,6 +18,8 @@
   - `sms-rules.md` — 候选人短信规则
   - `recording-return.md` — 录音与转写回传规则
   - `approval-and-google.md` — 授权审批与 Google 服务规则
+- `rules/gemini-model-priority.md` — Gemini 调用顺序与限定（Helium → 4 Hydrogen → Cue 自身模型；其他 Gemini 模型一律不用）
+- `skills/gemini-model-priority/SKILL.md` — 同上规则的 Cue Skill 版本，可直接添加为技能
 - `import/新开Cue一键导入.md` — 新开 Cue 账户的导入步骤
 - `import/agent-instruction.txt` — 可整段粘贴到 Agent Instructions 的文本
 
@@ -36,3 +38,4 @@
 ## 更新记录
 
 - 2026-12-30：创建仓库，写入 Josh 全部话术模板、身份、规则与 Memory。
+- 2027-01-01：新增 Gemini 模型调用顺序规则（gemini-helium → gemini-4-hydrogen → Cue 自身模型，禁止其他 Gemini 模型），写入 rules/、skills/ 与 memory JSON。
