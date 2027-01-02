@@ -18,7 +18,7 @@
   - `sms-rules.md` — 候选人短信规则
   - `recording-return.md` — 录音与转写回传规则
   - `approval-and-google.md` — 授权审批与 Google 服务规则
-- `rules/gemini-model-priority.md` — Gemini 调用顺序与限定（两把 Key、四个通道：Key1 Helium → Key1 4 Hydrogen → Key2 Helium → Key2 4 Hydrogen → 才回到 Cue 自身模型；其他 Gemini 模型一律不用；Key 值不入库）
+- `rules/gemini-model-priority.md` — Gemini 调用顺序与限定（三把 Key、六个通道：Key1 Helium → Key1 4 Hydrogen → Key2 Helium → Key2 4 Hydrogen → Key3 Helium → Key3 4 Hydrogen → 才回到 Cue 自身模型；其他 Gemini 模型一律不用；Key 值不入库）
 - `skills/gemini-model-priority/SKILL.md` — 同上规则的 Cue Skill 版本，可直接添加为技能
 - `skills/josh-role-faq/SKILL.md` — Josh 候选人电话答疑工作流（企业背景与产品吸引点、职位职责要求与吸引点、薪资口径、英文短答、兜底与回传）
 - `import/新开Cue一键导入.md` — 新开 Cue 账户的导入步骤
@@ -39,6 +39,6 @@
 ## 更新记录
 
 - 2026-12-30：创建仓库，写入 Josh 全部话术模板、身份、规则与 Memory。
-- 2027-01-02：Gemini 规则扩充为两把 Key、四个通道（Key 值不入库）。
+- 2027-01-02：Gemini 规则扩充为三把 Key、六个通道（Key 值不入库）。
 - 2027-01-01：新增 Gemini 模型调用顺序规则；新增 Josh 候选人电话答疑工作流 `skills/josh-role-faq/SKILL.md`。
 - 2027-01-01：新增 Gemini 模型调用顺序规则（gemini-helium → gemini-4-hydrogen → Cue 自身模型，禁止其他 Gemini 模型），写入 rules/、skills/ 与 memory JSON。
