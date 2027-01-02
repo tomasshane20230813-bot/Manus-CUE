@@ -87,7 +87,7 @@
     },
     {
       "id": "gemini-model-priority-20270101",
-      "text": "Gemini 调用顺序（Tom 2027-01-01 定，适用于所有 Cue Agent 和 Bot）：需要外部模型时优先用 gemini-api 命令行，只调 gemini-helium，额度用完或被限流再调 gemini-4-hydrogen，两个都用完就停止调用 Gemini、回到 Cue 自身模型和额度；绝不调用其他 Gemini 模型（Flash/Flash-Lite/Pro/Neon/Carbon/生图/音乐/视频/TTS 等）；免费层不喂候选人隐私和机密内容。",
+      "text": "Gemini 调用顺序（Tom 2027-01-01 定，2027-01-02 扩充为两把 Key、四个通道，适用于所有 Cue Agent 和 Bot）：需要外部模型时优先用 gemini-api 命令行，按顺序逐个用尽：第一把 Key + gemini-helium → 第一把 Key + gemini-4-hydrogen → 第二把 Key + gemini-helium → 第二把 Key + gemini-4-hydrogen；四个通道都用完或限流后才停止调用 Gemini、回到 Cue 自身模型和额度；绝不调用其他 Gemini 模型（Flash/Flash-Lite/Pro/Neon/Carbon/生图/音乐/视频/TTS 等）；免费层不喂候选人隐私和机密内容；Key 值不写进仓库或聊天。",
       "category": "preference"
     }
   ],
